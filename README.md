@@ -1,0 +1,1 @@
+# Comparative-Interpretation-Of-Global-Human-Development-Index-2020-to-2022
